@@ -1,10 +1,22 @@
 <a href="https://lexoperandi.bfldevlabs.studio/">
-  <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/lex-operandi.jpg" width="100%" alt="Lex Operandi — Inteligência jurídica aplicada. Do documento ao argumento.">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/capa-mobile.png">
+    <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/capa.png" width="100%" alt="Lex Operandi — Inteligência jurídica aplicada. Do documento ao argumento.">
+  </picture>
 </a>
 
 A **[Lex Operandi](https://lexoperandi.bfldevlabs.studio/)** reúne quatro ferramentas independentes para profissionais do Direito. Você pode escolher por onde começar conforme o que o caso pede.
 
 ## Os projetos
+
+<a href="https://dissero.bfldevlabs.studio/beta">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/dissero-mobile.svg">
+    <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/dissero.svg" width="100%" alt="Dissero — Elaboração jurídica">
+  </picture>
+</a>
+
+O **[Dissero](https://dissero.bfldevlabs.studio/beta)** ajuda a organizar os fatos e a construir a estratégia da peça no Claude. Depois de aprovar a linha de argumentação, você recebe uma minuta em Word com o estilo e o timbrado da sua banca para revisar antes de assinar.
 
 <a href="https://eluxi.bfldevlabs.studio/">
   <picture>
@@ -32,12 +44,3 @@ Com o **[Fons](https://fons.bfldevlabs.studio/beta)**, você consulta seus cader
 </a>
 
 O **[Zetema](https://zetema.bfldevlabs.studio/)** pesquisa jurisprudência e outras fontes oficiais a partir da questão jurídica do caso. As referências indicam a origem do material para que você possa ler a decisão e avaliar se o fundamento se aplica.
-
-<a href="https://dissero.bfldevlabs.studio/beta">
-  <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/dissero-mobile.svg">
-    <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/dissero.svg" width="100%" alt="Dissero — Elaboração jurídica">
-  </picture>
-</a>
-
-O **[Dissero](https://dissero.bfldevlabs.studio/beta)** ajuda a organizar os fatos e a construir a estratégia da peça no Claude. Depois de aprovar a linha de argumentação, você recebe uma minuta em Word com o estilo e o timbrado da sua banca para revisar antes de assinar.
