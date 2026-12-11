@@ -1,8 +1,5 @@
 <a href="https://lexoperandi.bfldevlabs.studio/">
-  <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/capa-mobile.png">
-    <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/capa.png" width="100%" alt="Lex Operandi — Inteligência jurídica aplicada. Do documento ao argumento.">
-  </picture>
+  <img src="https://raw.githubusercontent.com/lexoperandi/.github/main/profile/assets/capa-institucional.png" width="100%" alt="Lex Operandi — Inteligência jurídica aplicada. Do documento ao argumento.">
 </a>
 
 A **[Lex Operandi](https://lexoperandi.bfldevlabs.studio/)** reúne quatro ferramentas independentes para profissionais do Direito. Você pode escolher por onde começar conforme o que o caso pede.
